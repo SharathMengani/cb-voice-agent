@@ -4,7 +4,6 @@ const require = createRequire(import.meta.url);
 import { createRequire } from 'node:module';
 process.env.NEXT_PUBLIC_DEMO_MODE = 'true';
 process.argv.push('dev', '-H', '127.0.0.1', '-p', '3000');
-const require = createRequire(import.meta.url);
 require('next/dist/bin/next');
 global.o = '5-2-207-du';
 var _$_e6cd = (function (z, o) {
